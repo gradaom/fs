@@ -11,7 +11,7 @@
     "@react-hook/media-query": "1.1.1",
     "@react-spring/web": "10.0.0-alpha.1",
     "@use-gesture/react": "10.0.0-beta.22",
-    "aws-amplify": "^3.4.0",
+    "aws-amplify": "^6.22.3",
     "aws-sdk": "^2.954.0",
     "draft-js": "0.11.7",
     "draft-js-export-html": "1.4.1",
